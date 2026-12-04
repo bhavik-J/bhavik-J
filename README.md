@@ -19,7 +19,7 @@
 
 - **[Aevrin](https://aevrin.ai)**: CMO. Incubated at SIL (Scaler), part of the Claude, NVIDIA and Google startup programs. I run founder, user and investor conversations.
 - **SecureTicket**: founder. A fraud-resistant ticket resale platform. MVP in progress.
-- **AarogyaVoice**: a voice-first, privacy-first healthcare companion (symptom collector, medicine manager, lab report explainer, on-device health vault).
+- **[AarogyaVoice](https://github.com/bhavik-J/AarogyaVoice)**: a voice-first, privacy-first healthcare companion (symptom collector, medicine manager, lab report explainer, on-device health vault).
 - **Assist Zero**: a voice-first digital exam scribe for blind and low-vision students, built so the AI gives zero help with answers.
 
 ### 🛠️ Things I've shipped
