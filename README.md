@@ -7,6 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Hackathons-5-6f42c1?style=flat-square"/>
   <img src="https://img.shields.io/badge/Ship%20to%20Scale-2nd%20Runner--up-ff8c00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/iQOO%20Builders%20Cup-Top%2015%20Finalist-e6a700?style=flat-square"/>
   <img src="https://img.shields.io/badge/VC%20pitches-20%2B-0a7cff?style=flat-square"/>
 </p>
 <p align="center">
